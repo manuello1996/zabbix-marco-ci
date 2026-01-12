@@ -1,0 +1,26 @@
+zabbix:
+  url: "https://zabbix.example.com/api_jsonrpc.php"
+  username: "Admin"
+  password: "zabbix"
+  token: ""
+
+git:
+  repo_url: "https://github.com/org/zabbix-macros.git"
+  branch: "main"
+  local_path: "./macro-repo"
+  author_name: "macro-ci"
+  author_email: "macro-ci@example.com"
+  commit_message: "Update Zabbix global macros"
+  push: true
+  auth:
+    method: "https_pat"
+    username: "git-user"
+    token: "ghp_xxx"
+
+export:
+  macros_dir: "macros"
+  deleted_dir: "deleted"
+  deleted_log: "deleted/deleted_log.csv"
+  snapshot_file: "macros_snapshot.yaml"
+  include: []
+  ignore: []
